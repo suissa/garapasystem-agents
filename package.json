@@ -25,7 +25,8 @@
     "pm2:status": "pm2 status",
     "pm2:dev": "./scripts/pm2-safe-start.sh",
     "pm2:prod": "./scripts/pm2-safe-start-prod.sh",
-    "pm2:clean-restart": "pm2 stop all && pm2 delete all && rm -rf .next && npm run build && pm2 start ecosystem.config.js"
+    "pm2:clean-restart": "pm2 stop all && pm2 delete all && rm -rf .next && npm run build && pm2 start ecosystem.config.js",
+    "preinstall": "node preinstall.js"
   },
   "dependencies": {
     "@hookform/resolvers": "^5.1.1",
